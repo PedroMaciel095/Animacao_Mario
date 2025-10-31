@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --tamanhoPersonagem: calc(1424px/6);
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-image: url(../img/fundo.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+
+.mario {
+    width: 240px;
+    height: 20px;
+    background-image: url(../img/MarioBR.png);
+    background-repeat: no-repeat;
+    padding-top: 400px;
+    position: absolute;
+    left: 0;
+    top: 77%;
+    transform: translateY(-50%);
+    animation: andar 800ms steps(6) , mover 3s linear forwards;
+}
+
+@keyframes andar {
+    from {
+        background-position-x: 0px;
+    }
+
+    to {
+        background-position-x: -1423px;
+    }
+}
+
+@keyframes mover {
+    from {
+        transform: translate(-100%, -50%);
+    }
+
+    to {
+        transform: translate(70vw, -50%);
+    }
+}
